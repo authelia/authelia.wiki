@@ -1,5 +1,3 @@
-# Browser support for U2F
-
 Authelia has been tested on Chrome and Firefox. Here are the details for every browser.
 
 ## Chrome
