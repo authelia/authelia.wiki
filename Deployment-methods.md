@@ -8,7 +8,7 @@ Automatically tested at each commit
 
 ## Kubernetes
 
-Following this [link](./Kubernetes)
+Follow this [link](./Kubernetes)
 
 ## npm and fail2ban on bare metal
 
