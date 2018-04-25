@@ -1,6 +1,6 @@
 * [Home](./)
 * [Deployment methods](./Deployment-methods)
   * [Docker](./Docker)
-  * [Npm with fail2ban](./npm-and-Fail2Ban)
-  * [Kubernetes](./Kubernetes) 
+  * [Kubernetes](./Kubernetes)
+  * [Npm with fail2ban](./npm-and-Fail2Ban) (community)
 * [Browsers support](./Browser-support-for-U2F)
