@@ -1,1 +1,1 @@
-Welcome to the authelia wiki!
+Authelia is an authentication and authorization proxy server securing your web applications with 2-factor authentication and providing Single Sign-On feature.
