@@ -1,4 +1,4 @@
-Authelia is a full-featured authentication and authorization server securing your web applications with 2-factor and providing Single Sign-On feature.
+**Authelia** is an open-source authentication and authorization server licensed under the MIT license. Authelia bring 2-factor authentication and single sign-on to secure web applications and ease authentication.
 
 ## Features summary
 
