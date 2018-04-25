@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 * Kubernetes cluster is set up.
 * LDAP server is set up.
@@ -6,7 +6,7 @@
 * Mongo database is set up.
 * SMTP server is set up.
 
-# Getting started
+## Getting started
 
 1. Install ingress-nginx
 
@@ -127,7 +127,7 @@ spec:
 ```
 
 2. Add Authelia's configuration as ConfigMap in your cluster.
-Below is an example of such a configuration:
+For that, create a file called config.yml with the following content and update the configuration with your own parameters (such as you own LDAP, redis and mongo service names, secrets, etc...)
 ```
 ###############################################################
 #                   Authelia configuration                    #
@@ -341,6 +341,10 @@ notifier:
     port: 1025
     sender: admin@example.com
 ```
+Once the file is created use the following command to upload it to your cluster:
+
+`kubectl create configmap authelia-config --namespace=authelia --from-file=config.yml`
+
 3. Install Authelia in your cluster with the following kube configuration.
 ```
 ---
