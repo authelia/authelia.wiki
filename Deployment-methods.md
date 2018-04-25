@@ -2,7 +2,7 @@ Authelia can be deployed in several ways. Indeed it can be deployed from the npm
 
 Please some of those methods are tested automatically in the repo, some are manually tested regularly and some come from the community but have not been tested deeply by maintainers.
 
-## docker-compose
+## Docker with docker-compose
 
 Automatically tested at each commit
 
@@ -10,6 +10,6 @@ Automatically tested at each commit
 
 Tested manually
 
-## NPM with fail2ban
+## NPM with fail2ban on bare metal
 
 Not tested by maintainer (yet).
