@@ -1,3 +1,6 @@
+The following deployment process has been used by a member of the community but it is not tested in this repository. Please ask your questions to the community using Slack or Gitter before creating an issue.
+
+***
 Assumptions:
 - Your system runs a recent Debian-based GNU/Linux distribution – *i.e.* it makes use of *systemd* (System V is getting old).
 - Basics are installed – Wget, NodeJS, NPM, Fail2Ban, Nginx, etc.
