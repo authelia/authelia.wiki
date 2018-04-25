@@ -11,3 +11,7 @@ as 2nd factor.
 * User-defined access control per subdomain and resource.
 * Support of [basic authentication] for endpoints protected by single factor.
 * High-availability using a highly-available distributed database and KV store.
+
+
+[TOTP]: https://en.wikipedia.org/wiki/Time-based_One-time_Password_Algorithm
+[U2F]: https://www.yubico.com/about/background/fido/
