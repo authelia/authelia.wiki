@@ -1,3 +1,5 @@
+This tutorial is derived from the example provided in the repository under `example/kube`.
+
 ## Requirements
 
 * Kubernetes cluster is set up.
@@ -17,18 +19,18 @@ Install an [ingress-nginx](https://github.com/kubernetes/ingress-nginx) ingress 
 apiVersion: extensions/v1beta1
 kind: Deployment
 metadata:
-  name: nginx-ingress-controller-external
+  name: nginx-ingress-controller
   namespace: authelia
   labels:
-    k8s-app: nginx-ingress-controller-external
+    k8s-app: nginx-ingress-controller
 spec:
   replicas: 1
   revisionHistoryLimit: 0
   template:
     metadata:
       labels:
-        k8s-app: nginx-ingress-controller-external
-        name: nginx-ingress-controller-external
+        k8s-app: nginx-ingress-controller
+        name: nginx-ingress-controller
       annotations:
         prometheus.io/port: '10254'
         prometheus.io/scrape: 'true'
@@ -36,7 +38,7 @@ spec:
       terminationGracePeriodSeconds: 60
       containers:
       - image: quay.io/kubernetes-ingress-controller/nginx-ingress-controller:0.13.0
-        name: nginx-ingress-controller-external
+        name: nginx-ingress-controller
         imagePullPolicy: Always
         ports:
         - containerPort: 80
@@ -59,23 +61,22 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: nginx-ingress-controller-external-service
+  name: nginx-ingress-controller-service
   namespace: authelia
   labels:
-    k8s-app: nginx-ingress-controller-external
+    k8s-app: nginx-ingress-controller
 spec:
   selector:
-    k8s-app: nginx-ingress-controller-external
+    k8s-app: nginx-ingress-controller
   ports:
     - port: 80
       name: http
     - port: 443
       name: https
   externalIPs:
-    - 192.168.39.26  # Replace this IP with your public IP.
+    - 192.168.39.26  # <------- Replace this IP with your public IP or use a LoadBalancer service type
 ---
-# This is the definition of the default backend for requests
-# with unknown routes.
+# Below is the definition of the default backend for requests with unknown routes.
 apiVersion: extensions/v1beta1
 kind: Deployment
 metadata:
@@ -94,22 +95,8 @@ spec:
       containers:
       - name: default-http-backend
         image: gcr.io/google_containers/defaultbackend:1.4
-        livenessProbe:
-          httpGet:
-            path: /healthz
-            port: 8080
-            scheme: HTTP
-          initialDelaySeconds: 30
-          timeoutSeconds: 5
         ports:
         - containerPort: 8080
-        resources:
-          limits:
-            cpu: 10m
-            memory: 20Mi
-          requests:
-            cpu: 10m
-            memory: 20Mi
 ---
 apiVersion: v1
 kind: Service
