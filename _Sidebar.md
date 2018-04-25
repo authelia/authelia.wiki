@@ -1,5 +1,5 @@
 * [Home](./)
 * [Deployment methods](./Deployment-methods)
   * [npm and fail2ban](./npm-and-Fail2Ban)
-  * [Kubernetes](./example/kube/README.md) 
+  * [Kubernetes](./Kubernetes) 
 * [Browsers support](./Browser-support-for-U2F)
