@@ -1,4 +1,4 @@
-Deploying **Authelia** using Docker is fairly simple. Pull [clems4ever/authelia](https://hub.docker.com/r/clems4ever/authelia/), edit the template configuration to fit your environment and that's it!
+Deploying **Authelia** using Docker is fairly simple. Pull [clems4ever/authelia](https://hub.docker.com/r/clems4ever/authelia/), edit the template configuration to fit your environment and run the container with the configuration mounted in /etc/authelia/config.yml, that's it!
 
 If you don't have any environment yet, don't worry! There is all you need in the repository to deploy a new test environment from scratch on your development machine. Follow the steps.
 
