@@ -1,4 +1,4 @@
-**Authelia** is an open-source authentication and authorization server licensed under the MIT license. Authelia bring 2-factor authentication and single sign-on to secure web applications and ease authentication.
+**Authelia** is an open-source authentication and authorization server licensed under the MIT license. Authelia brings 2-factor authentication and single sign-on to secure web applications and ease authentication.
 
 ## Features summary
 
