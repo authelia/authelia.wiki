@@ -1,0 +1,1 @@
+Refere to the [README](https://github.com/clems4ever/authelia)
