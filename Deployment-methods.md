@@ -2,10 +2,6 @@ Authelia can be deployed in several ways. Indeed it can be deployed from the npm
 
 Please some of those methods are tested automatically in the repo, some are manually tested regularly and some come from the community but have not been tested deeply by maintainers.
 
-## Docker
-
-Follow this [link](./Docker).
-
 ## Kubernetes
 
 Follow this [link](./Kubernetes).
